@@ -1,0 +1,31 @@
+customer_id,first_name,last_name,email,city,state,age,signup_date
+1,Aarav,Patel,aarav.patel@gmail.com,Ahmedabad,Gujarat,24,2021-03-15
+2,Diya,Shah,diya.shah@yahoo.com,Surat,Gujarat,28,2020-07-22
+3,Rohan,Mehta,rohan.mehta@gmail.com,Mumbai,Maharashtra,35,2019-01-10
+4,Ananya,Joshi,ananya.joshi@gmail.com,Pune,Maharashtra,22,2022-05-18
+5,Vivaan,Desai,vivaan.desai@outlook.com,Vadodara,Gujarat,31,2018-11-09
+6,Kiara,Patel,kiara.patel@gmail.com,Jaipur,Rajasthan,27,2021-09-25
+7,Arjun,Singh,arjun.singh@gmail.com,Delhi,Delhi,42,2017-06-12
+8,Meera,Sharma,meera.sharma@yahoo.com,Delhi,Delhi,19,2023-02-14
+9,Ayaan,Verma,ayaan.verma@gmail.com,Lucknow,Uttar Pradesh,29,2020-12-05
+10,Ishita,Gupta,ishita.gupta@gmail.com,Kanpur,Uttar Pradesh,33,2019-08-30
+11,Aditya,Kumar,aditya.kumar@gmail.com,Patna,Bihar,26,2022-04-21
+12,Saanvi,Roy,saanvi.roy@gmail.com,Kolkata,West Bengal,21,2021-01-16
+13,Riya,Patel,riya.patel@yahoo.com,Rajkot,Gujarat,38,2018-03-08
+14,Kabir,Shah,kabir.shah@gmail.com,Ahmedabad,Gujarat,30,2019-10-19
+15,Aanya,Nair,aanya.nair@gmail.com,Kochi,Kerala,25,2020-05-11
+16,Veer,Reddy,veer.reddy@gmail.com,Hyderabad,Telangana,45,2017-09-27
+17,Pari,Kapoor,pari.kapoor@gmail.com,Chandigarh,Punjab,23,2022-11-02
+18,Reyansh,Mishra,reyansh.mishra@gmail.com,Bhopal,Madhya Pradesh,36,2018-07-14
+19,Anika,Das,anika.das@gmail.com,Bhubaneswar,Odisha,27,2021-06-06
+20,Dhruv,Joshi,dhruv.joshi@gmail.com,Nagpur,Maharashtra,32,2019-04-24
+21,Aryan,Patel,aryan.patel@gmail.com,Ahmedabad,Gujarat,20,2023-01-15
+22,Sara,Khan,sara.khan@yahoo.com,Mumbai,Maharashtra,41,2018-12-20
+23,Advait,Sharma,advait.sharma@gmail.com,Delhi,Delhi,29,2020-02-08
+24,Krisha,Patel,krisha.patel@gmail.com,Surat,Gujarat,34,2019-06-18
+25,Arnav,Gupta,arnav.gupta@gmail.com,Lucknow,Uttar Pradesh,24,2022-08-10
+26,Myra,Singh,myra.singh@gmail.com,Jaipur,Rajasthan,37,2017-11-29
+27,Atharv,Patel,atharv.patel@gmail.com,Rajkot,Gujarat,28,2021-04-04
+28,Siya,Verma,siya.verma@gmail.com,Pune,Maharashtra,22,2023-03-12
+29,Rudra,Kumar,rudra.kumar@yahoo.com,Patna,Bihar,39,2018-01-22
+30,Aadhya,Shah,aadhya.shah@gmail.com,Vadodara,Gujarat,26,2020-10-15
